@@ -10,7 +10,7 @@
 
 
 
-**Quantitative Analyst and researcher** in **Société Générale** Pricing team for almost 2 years, ready to start a new chapter in **Quantitative Finance**.
+**Quantitative Researcher** in **Société Générale** Pricing team for almost 2 years, ready to start a new chapter in **Quantitative Finance**.
 
 <p align="center">
 <a href="https://github-readme-stats.vercel.app/api?username=OiAb&count_private=true&show_icons=true&include_all_commits=false&hide_border=true&hide_title=true">
