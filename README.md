@@ -10,7 +10,7 @@
 
 
 
-Hello, I'm **ABCHIR Ouijdane**. I'm skilled in **Finance** and **Computer Science** and specifically passionate about **Quantitative Finance**, double graduate of **ECOLE DES MINES** in **Artificial Intelligence and Data Science**, and **Paris1 Panthéon-Sorbonne University** in **Msc Quantitative Finance**.
+**Quantitative Analyst and researcher** in **Société Générale** Pricing team for almost 2 years, ready to start a new chapter in **Quantitative Finance**.
 
 <p align="center">
 <a href="https://github-readme-stats.vercel.app/api?username=OiAb&count_private=true&show_icons=true&include_all_commits=false&hide_border=true&hide_title=true">
@@ -37,7 +37,7 @@ Hello, I'm **ABCHIR Ouijdane**. I'm skilled in **Finance** and **Computer Scienc
 
 
 ##  How to reach me 📫
- * ✉️  [Email](ouijdaneabchir@gmail.com)
+ * ✉️  **Email** : ouijdaneabchir@gmail.com
 
 
 
@@ -71,29 +71,16 @@ Hello, I'm **ABCHIR Ouijdane**. I'm skilled in **Finance** and **Computer Scienc
 ## My skills 📜
 
 
-- Stochastic Calculus
+- Stochastic Modeling
+- OTC and Structured Cross asset Pricing : IR, Equity, Inflation and Credit
+- Calibration
 - Algorithmic Trading
-- Arbitrage Pricing
-- Calibration in Quantitative Finance
-- Interest rate models
-- Monte Carlo Methods and Malliavin Calculus
-- Financial Time Series
 - Market Risk Measure
-- Financial Products and Pricing
-- Convex Analysis and optimization
 - Probability and Statistics
 - Machine Learning & Data Science applied to Finance
-- Deep Learning
-- Ensemble Learning
-- Statistical Learning
 - Python, C++
 - R, VBA
 - C, C#
-- PyTorch, TenserFlow, Keras, Numpy
-- Mysql, PostgreSql, Oracle, Firebase
-- Power BI
-- Azure
-- Git, Gitlab
 
   ## My certifications 📜
 
