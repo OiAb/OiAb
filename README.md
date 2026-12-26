@@ -32,7 +32,7 @@
 ![C#](https://img.shields.io/badge/-Csharp-black?style=flat-square&logo=Csharp) 
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c++)
 ![MySQL](https://img.shields.io/badge/-MYSQL-black?style=flat-square&logo=mysql)
-![PowerBI](https://img.shields.io/badge/-powerbi-black?style=flat-square&logo=PowerBI)
+![Power BI](https://img.shields.io/badge/-powerbi-black?style=flat-square&logo=PowerBI)
 ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
 
 
