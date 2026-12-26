@@ -79,7 +79,7 @@
 - Probability and Statistics
 - Machine Learning & Data Science applied to Finance
 - Python, C++
-- R, VBA
+- R, VBA, Power BI
 - C, C#
 
   ## My certifications 📜
